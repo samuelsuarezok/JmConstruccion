@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JM Construcción y Soluciones Integrales | Obra, remodelación y steel frame en Córdoba</title>
+<meta name="description" content="Tabiques, cielorrasos, revestimientos, electricidad, pintura y steel frame en Córdoba. Obra completa con materiales de primera línea. Consultas sin cargo.">
+
+<!-- Tipografías: Bricolage Grotesque (display) + Manrope (texto) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================================================
+     HEADER FLOTANTE
+     ============================================================ -->
+<header class="head" id="head">
+  <div class="head__bar">
+    <a class="brand" href="#inicio" aria-label="JM Construcción y Soluciones Integrales">
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="0" y="0" width="40" height="40" rx="12" fill="currentColor"/>
+        <path d="M8 24 L20 13 L32 24" fill="none" stroke="#F2A20C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M14 33 V24 h12 v9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand__name">JM<span class="brand__sub">Construcción</span></span>
+    </a>
+
+    <nav class="menu" id="menu">
+      
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a href="#trabajos">Trabajos</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
+
+    <a class="pill pill--amber head__cta" href="#presupuesto">Presupuesto sin cargo</a>
+
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- ============================================================
+     HERO — foto a sangre + tarjeta flotante
+     ============================================================ -->
+<section class="hero" id="inicio">
+  <img class="hero__bg" src="img/fachada-moderna.jpg" alt="" aria-hidden="true" width="1200" height="900">
+  <div class="hero__veil" aria-hidden="true"></div>
+
+  <div class="hero__inner">
+    <p class="tag">Córdoba, Argentina</p>
+    <h1 class="hero__h1">
+      ¿Pensando en <em>renovar</em><br>o construir?
+    </h1>
+    <p class="hero__lead">Hacemos realidad tus proyectos con la máxima calidad y prolijidad del mercado.</p>
+
+    <div class="hero__card">
+      <div class="hero__card-copy">
+        <p class="hero__card-kicker">Consultas sin cargo</p>
+        <p class="hero__card-text">Contanos qué necesitás y te armamos un presupuesto a tu medida, con materiales y plazos.</p>
+      </div>
+      <div class="hero__card-actions">
+        <a class="pill pill--amber" href="#presupuesto">Pedir presupuesto</a>
+        <a class="pill pill--line head__cta" href="#trabajos">Ver trabajos</a>
+      </div>
+    </div>
+  </div>
+
+  <ul class="hero__stats">
+    <li><strong>6</strong><span>especialidades bajo un mismo equipo</span></li>
+    <li><strong>100%</strong><span>de la obra, de principio a fin</span></li>
+    <li><strong>0</strong><span>costo por la consulta y el presupuesto</span></li>
+  </ul>
+</section>
+
+<!-- Cinta de servicios en movimiento -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>Tabiques</span><b>◆</b><span>Cielorrasos</span><b>◆</b><span>Revestimientos</span><b>◆</b><span>Electricidad</span><b>◆</b><span>Pintura</span><b>◆</b><span>Steel Frame</span><b>◆</b>
+    <span>Tabiques</span><b>◆</b><span>Cielorrasos</span><b>◆</b><span>Revestimientos</span><b>◆</b><span>Electricidad</span><b>◆</b><span>Pintura</span><b>◆</b><span>Steel Frame</span><b>◆</b>
+  </div>
+</div>
+
+<!-- ============================================================
+     LA OBRA — presentación
+     ============================================================ -->
+<section class="about" id="obra">
+  <div class="shell about__grid">
+    <div class="about__media reveal">
+      <img src="img/living-terminado.jpg" alt="Living terminado con piso de madera y pintura nueva" loading="lazy" width="1400" height="1235">
+      <div class="about__badge">
+        <span>Garantía de confianza</span>
+        <em>y terminaciones profesionales</em>
+      </div>
+    </div>
+
+    <div class="about__copy reveal">
+      <p class="eyebrow">Quiénes somos</p>
+      <h2 class="h2">Un solo equipo para toda<br>la obra, de la idea a la<br>última mano de pintura.</h2>
+      <p class="lead">Trabajamos en casas, departamentos y locales de Córdoba. Nos ocupamos del desarrollo completo, conseguimos los materiales y te asesoramos en cada decisión, para que no tengas que coordinar cinco gremios distintos.</p>
+      <a class="arrowlink" href="#servicios">Ver todo lo que hacemos <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SERVICIOS — índice editorial con vista previa al pasar el mouse
+     ============================================================ -->
+<section class="svc" id="servicios">
+  <div class="shell">
+    <div class="svc__head reveal">
+      <p class="eyebrow eyebrow--light">Nuestros servicios especializados</p>
+      <h2 class="h2 h2--light">Seis oficios,<br>una sola coordinación.</h2>
+    </div>
+
+    <ul class="svc__list" id="svcList">
+      <li class="svc__row reveal" data-img="img/tabiques.jpg">
+        <span class="svc__name">Tabiques / Divisiones</span>
+        <span class="svc__desc">Redistribuimos ambientes con placa de yeso: rápido, limpio y listo para pintar.</span>
+        <span class="svc__go" aria-hidden="true">→</span>
+      </li>
+      <li class="svc__row reveal" data-img="img/cielorraso-desmontable.jpg">
+        <span class="svc__name">Cielorrasos</span>
+        <span class="svc__desc">Desmontables y de junta fina, con iluminación embutida y superficie pareja.</span>
+        <span class="svc__go" aria-hidden="true">→</span>
+      </li>
+      <li class="svc__row reveal" data-img="img/revestimiento.jpg">
+        <span class="svc__name">Revestimientos</span>
+        <span class="svc__desc">Anti-humedad y térmicos. Resolvemos el problema de fondo y mejoramos el confort.</span>
+        <span class="svc__go" aria-hidden="true">→</span>
+      </li>
+      <li class="svc__row reveal" data-img="img/electricista.jpg">
+        <span class="svc__name">Electricidad</span>
+        <span class="svc__desc">Instalaciones y reformas: tableros, cableado, tomas e iluminación bajo norma.</span>
+        <span class="svc__go" aria-hidden="true">→</span>
+      </li>
+      <li class="svc__row reveal" data-img="img/pintura.jpg">
+        <span class="svc__name">Pintura</span>
+        <span class="svc__desc">Interiores y exteriores, con preparación previa para que el acabado dure.</span>
+        <span class="svc__go" aria-hidden="true">→</span>
+      </li>
+      <li class="svc__row reveal" data-img="img/steel-frame.jpg">
+        <span class="svc__name">Steel Frame</span>
+        <span class="svc__desc">Y construcción en general: viviendas y ampliaciones en seco, más rápidas.</span>
+        <span class="svc__go" aria-hidden="true">→</span>
+      </li>
+    </ul>
+
+    <!-- Vista previa que sigue al cursor (solo escritorio) -->
+    <div class="svc__preview" id="svcPreview" aria-hidden="true"><img src="" alt=""></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PROCESO — servicios integrales, en tres pasos
+     ============================================================ -->
+<section class="steps" id="proceso">
+  <div class="shell">
+    <div class="steps__head reveal">
+      <p class="eyebrow">Servicios integrales</p>
+      <h2 class="h2">Nos encargamos de todo para que<br>no tengas que preocuparte por nada.</h2>
+    </div>
+
+    <ol class="steps__list">
+      <li class="step reveal">
+        <span class="step__n">01</span>
+        <h3>Desarrollo completo de la obra</h3>
+        <p>Un responsable coordina a todos los gremios y te da el avance real, sin que tengas que estar encima.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n">02</span>
+        <h3>Provisión de materiales de primera línea</h3>
+        <p>Compramos con precio de obra y traemos marcas conocidas. Vos aprobás la lista antes de arrancar.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n">03</span>
+        <h3>Asesoramiento técnico personalizado</h3>
+        <p>Te explicamos qué conviene en tu caso y por qué, con las alternativas y lo que cuesta cada una.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================================================
+     TRABAJOS
+     ============================================================ -->
+<section class="work" id="trabajos">
+  <div class="shell">
+    <div class="work__head reveal">
+      <p class="eyebrow">Trabajos terminados</p>
+      <h2 class="h2">Obras entregadas.</h2>
+      <p class="lead lead--tight">Cada una empezó con una consulta sin cargo.</p>
+    </div>
+
+    <div class="work__grid">
+      <figure class="work__item work__item--tall reveal">
+        <img src="img/tabiques.jpg" alt="Tabique divisorio revestido en ladrillo en un comedor" loading="lazy" width="1000" height="750">
+        <figcaption><span>División de ambientes</span><em>Comedor</em></figcaption>
+      </figure>
+      <figure class="work__item reveal">
+        <img src="img/cielorraso-desmontable.jpg" alt="Cielorraso desmontable con paneles LED" loading="lazy" width="554" height="554">
+        <figcaption><span>Cielorraso desmontable</span><em>Salón</em></figcaption>
+      </figure>
+      <figure class="work__item reveal">
+        <img src="img/revestimiento.jpg" alt="Revestimiento de listones de madera en pared de living" loading="lazy" width="554" height="554">
+        <figcaption><span>Revestimiento decorativo</span><em>Living</em></figcaption>
+      </figure>
+      <figure class="work__item work__item--wide reveal">
+        <img src="img/drywall-cielorraso.jpg" alt="Pasillo con tabiques y cielorrasos terminados" loading="lazy" width="1326" height="1400">
+        <figcaption><span>Tabiques y cielorrasos</span><em>Pasillo de oficinas</em></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PRESUPUESTO
+     ============================================================ -->
+<section class="quote" id="presupuesto">
+  <div class="shell quote__grid">
+
+    <div class="quote__copy reveal">
+      <p class="eyebrow eyebrow--light">¡Consultas sin cargo!</p>
+      <h2 class="h2 h2--light">Presupuestos<br>a tu medida.</h2>
+      <p class="lead lead--light">Escribinos y coordinamos una visita. Te enviamos el detalle por escrito, sin compromiso.</p>
+
+      <ul class="quote__direct">
+        <li><span>Encargado</span><strong>Mendocilla Jaime</strong></li>
+        <li><span>Teléfono 1</span><a href="tel:+543516671475">351 6671475</a></li>
+        <li><span>Teléfono 2</span><a href="tel:+543515291772">351 5291772</a></li>
+        <li><span>E-mail</span><a href="mailto:chimbote.2000@hotmail.com">chimbote.2000@hotmail.com</a></li>
+      </ul>
+    </div>
+
+    <div class="formcard reveal">
+      <h3 class="formcard__title">Pedí tu presupuesto</h3>
+      <form id="leadForm" novalidate>
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Tu nombre y apellido" required>
+          <small class="error" data-error-for="nombre"></small>
+        </div>
+        <div class="field">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="nombre@correo.com" required>
+          <small class="error" data-error-for="email"></small>
+        </div>
+        <div class="field">
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono" autocomplete="tel" placeholder="351 1234567" required>
+          <small class="error" data-error-for="telefono"></small>
+        </div>
+        <div class="field">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Qué querés hacer, dónde y para cuándo" required></textarea>
+          <small class="error" data-error-for="mensaje"></small>
+        </div>
+        <button class="pill pill--amber pill--block" type="submit">Enviar por WhatsApp</button>
+        <p class="formcard__note">Se abre WhatsApp con tu mensaje ya escrito.</p>
+        <p class="formcard__ok" id="formOk" role="status" hidden>Listo. Abrimos WhatsApp con tu consulta.</p>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     PREGUNTAS FRECUENTES
+     ============================================================ -->
+<section class="faq" id="faq">
+  <div class="shell faq__grid">
+
+    <div class="faq__aside reveal">
+      <p class="eyebrow">Preguntas frecuentes</p>
+      <h2 class="h2">Lo que nos<br>preguntan siempre.</h2>
+      <p class="lead">Si tu duda no está acá, escribinos y te respondemos el mismo día.</p>
+      <a class="arrowlink" href="#presupuesto">Hacer una consulta <span aria-hidden="true">&#8594;</span></a>
+    </div>
+
+    <div class="faq__list reveal" id="faqList">
+      <details class="qa">
+        <summary><span>¿Cuánto tarda en llegar el presupuesto?</span><i aria-hidden="true"></i></summary>
+        <div class="qa__body"><p>Coordinamos la visita dentro de las 48 horas y te enviamos el detalle por escrito en dos o tres días. La visita y el presupuesto no tienen costo ni te comprometen a nada.</p></div>
+      </details>
+
+      <details class="qa">
+        <summary><span>¿Los materiales están incluidos?</span><i aria-hidden="true"></i></summary>
+        <div class="qa__body"><p>Podés elegir. Nos encargamos de la provisión completa con materiales de primera línea y precio de obra, o cotizamos solo la mano de obra si preferís comprarlos vos. En ambos casos vas a ver la lista antes de que arranquemos.</p></div>
+      </details>
+
+      <details class="qa">
+        <summary><span>¿Trabajan fuera de la ciudad de Córdoba?</span><i aria-hidden="true"></i></summary>
+        <div class="qa__body"><p>Sí, cubrimos la ciudad y el Gran Córdoba. Para localidades más alejadas consultanos: según la distancia puede haber un adicional por traslado, y te lo decimos antes de presupuestar.</p></div>
+      </details>
+
+      <details class="qa">
+        <summary><span>¿Puedo seguir viviendo en la casa durante la obra?</span><i aria-hidden="true"></i></summary>
+        <div class="qa__body"><p>En la mayoría de los trabajos, sí. Organizamos la obra por etapas, protegemos muebles y pisos, y dejamos limpio al terminar cada jornada.</p></div>
+      </details>
+
+      <details class="qa">
+        <summary><span>¿Qué garantía tienen los trabajos?</span><i aria-hidden="true"></i></summary>
+        <div class="qa__body"><p>Respondemos por las terminaciones. Si después de la entrega aparece algún detalle atribuible a nuestro trabajo, volvemos y lo corregimos sin cargo.</p></div>
+      </details>
+
+      <details class="qa">
+        <summary><span>¿Cómo se paga?</span><i aria-hidden="true"></i></summary>
+        <div class="qa__body"><p>Con un anticipo para materiales y el resto en pagos atados al avance de la obra. Todo queda escrito en el presupuesto, sin sorpresas al final.</p></div>
+      </details>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     PIE
+     ============================================================ -->
+<footer class="foot">
+  <div class="shell">
+    <div class="foot__legal">
+      <p>© <span id="year">2026</span> JM Construcción y Soluciones Integrales · Córdoba, Argentina</p>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="wa-float" href="https://wa.me/5493516671475?text=Hola%20JM%20Construcci%C3%B3n%2C%20vi%20la%20web%20y%20quisiera%20pedir%20un%20presupuesto." target="_blank" rel="noopener" aria-label="Pedir presupuesto por WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-2.6-.9-4.3-3.5-4.4-3.6-.1-.2-1-1.4-1-2.6s.6-1.8.9-2.1c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .8 1.7 1.1 2 1.2.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.2.1.6-.1 1z"/></svg>
+  <span>Comunicate con Nosotros</span>
+</a>
+
+<script src="script.js" defer></script>
+</body>
+</html>
