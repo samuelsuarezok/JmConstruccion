@@ -1,11 +1,12 @@
 /* ============================================================
    JM CONSTRUCCIÓN — JavaScript vanilla
-   1. Menú móvil
-   2. Vista previa de servicios que sigue al cursor
-   3. Validación del formulario + envío por WhatsApp
-   4. Preguntas frecuentes (acordeón)
-   5. Aparición al hacer scroll
-   6. Año actual
+   1. Medición de eventos
+   2. Menú móvil
+   3. Vista previa de servicios que sigue al cursor
+   4. Validación del formulario + envío por WhatsApp y e-mail
+   5. Preguntas frecuentes (acordeón)
+   6. Aparición al hacer scroll
+   7. Año actual
    ============================================================ */
 
 (function () {
@@ -14,7 +15,22 @@
   var WHATSAPP = '5493516671475'; // 54 + 9 + 351 + número
   var ACCESS_KEY = 'a3c67e7c-218e-4e3a-963d-eaa57618f93f'; // Web3Forms: reenvía el formulario por e-mail
 
-  /* ---------- 1. Menú móvil ---------- */
+  /* ---------- 1. Medición ----------
+     Envía un evento a Vercel Web Analytics si está disponible.
+     Si no lo está (o el plan no incluye eventos), no hace nada. */
+  function track(nombre, datos) {
+    try {
+      if (typeof window.va === 'function') window.va('event', { name: nombre, data: datos || {} });
+    } catch (e) { /* la medición nunca debe romper la página */ }
+  }
+
+  // Clics en cualquier enlace marcado con data-track
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-track]') : null;
+    if (el) track(el.getAttribute('data-track'));
+  });
+
+  /* ---------- 2. Menú móvil ---------- */
   var burger = document.getElementById('burger');
   var bar = document.querySelector('.head__bar');
 
@@ -32,7 +48,7 @@
     });
   }
 
-  /* ---------- 2. Vista previa de servicios ----------
+  /* ---------- 3. Vista previa de servicios ----------
      Al pasar el mouse por una fila se muestra la foto de ese servicio
      siguiendo al cursor. Se desactiva en pantallas táctiles. */
   var preview = document.getElementById('svcPreview');
@@ -71,7 +87,7 @@
     });
   }
 
-  /* ---------- 3. Formulario ---------- */
+  /* ---------- 4. Formulario ---------- */
   var form = document.getElementById('leadForm');
   var okMsg = document.getElementById('formOk');
 
@@ -140,6 +156,8 @@
         'Teléfono: ' + form.elements.telefono.value.trim() + '\n' +
         'Consulta: ' + form.elements.mensaje.value.trim();
 
+      track('formulario-enviado');
+
       // 1) WhatsApp primero y de forma sincrónica: si se abriera después
       //    del fetch, el navegador lo bloquearía por no venir directo del clic.
       window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(texto), '_blank', 'noopener');
@@ -171,7 +189,7 @@
     });
   }
 
-  /* ---------- 4. Preguntas frecuentes: una respuesta abierta por vez ---------- */
+  /* ---------- 5. Preguntas frecuentes: una respuesta abierta por vez ---------- */
   var faqList = document.getElementById('faqList');
   if (faqList) {
     var qas = faqList.querySelectorAll('.qa');
@@ -185,7 +203,7 @@
     });
   }
 
-  /* ---------- 5. Aparición al hacer scroll ---------- */
+  /* ---------- 6. Aparición al hacer scroll ---------- */
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
     var obs = new IntersectionObserver(function (entries) {
@@ -201,7 +219,7 @@
     Array.prototype.forEach.call(items, function (el) { el.classList.add('is-visible'); });
   }
 
-  /* ---------- 6. Año ---------- */
+  /* ---------- 7. Año ---------- */
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 })();

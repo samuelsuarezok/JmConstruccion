@@ -446,3 +446,68 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.02;letter-spac
   *,*::before,*::after{animation:none !important;transition:none !important;}
   .reveal{opacity:1;transform:none;}
 }
+
+/* ============================================================
+   18. Zona de cobertura
+   ============================================================ */
+.zone{background:var(--cal);padding:100px 0;border-top:1px solid var(--line);}
+.zone__head{max-width:24ch;margin-bottom:48px;}
+.zone__cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;}
+.zone__label{
+  font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.16em;
+  font-family:var(--body);color:var(--muted);margin-bottom:18px;
+}
+.chips{display:flex;flex-wrap:wrap;gap:9px;}
+.chips li{
+  background:var(--white);border:1px solid var(--line);border-radius:100px;
+  padding:9px 17px;font-size:15px;font-weight:500;color:var(--ink);
+}
+.zone__note{
+  margin:44px 0 0;padding-top:26px;border-top:1px solid var(--line);
+  color:var(--muted);font-size:16px;max-width:64ch;
+}
+
+/* ============================================================
+   19. Aviso de privacidad del formulario
+   ============================================================ */
+.formcard__legal{
+  margin:10px 0 0;text-align:center;font-size:12.5px;line-height:1.5;color:var(--muted);
+}
+.formcard__legal a{text-decoration:underline;text-underline-offset:2px;}
+.formcard__legal a:hover{color:var(--ink);}
+.foot__legal-links{display:flex;gap:22px;align-items:center;}
+
+/* ============================================================
+   20. Página legal
+   ============================================================ */
+.is-legal{background:var(--white);}
+.is-legal .head__bar{justify-content:space-between;}
+.is-legal .head__cta{display:inline-flex;}
+.legal{padding:170px 24px 90px;}
+.legal__shell{max-width:760px;margin-inline:auto;}
+.legal__title{font-size:clamp(34px,5vw,54px);margin-bottom:12px;}
+.legal__date{color:var(--muted);font-size:15px;margin:0 0 48px;}
+.legal h2{
+  font-size:23px;margin:44px 0 12px;padding-top:26px;
+  border-top:1px solid var(--line);
+}
+.legal p{margin:0 0 14px;color:#3B4657;}
+.legal ul{margin:0 0 14px;padding-left:0;display:grid;gap:10px;}
+.legal li{
+  padding-left:20px;position:relative;color:#3B4657;
+}
+.legal li::before{
+  content:"";position:absolute;left:0;top:11px;
+  width:7px;height:7px;border-radius:50%;background:var(--amber);
+}
+.legal a{color:var(--navy);text-decoration:underline;text-underline-offset:2px;}
+.legal a:hover{color:var(--amber);}
+.legal__back{margin-top:52px;font-weight:600;}
+.foot--slim{padding:26px 0;}
+.foot--slim .foot__legal{padding-top:0;}
+
+@media (max-width:900px){
+  .zone__cols{grid-template-columns:minmax(0,1fr);gap:36px;}
+  .zone{padding:70px 0;}
+  .legal{padding-top:140px;}
+}
