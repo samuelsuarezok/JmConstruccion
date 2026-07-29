@@ -288,6 +288,8 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.02;letter-spac
   font-family:var(--display);font-weight:700;font-size:21px;color:var(--white);
 }
 .quote__direct a:hover{color:var(--amber);}
+.quote__direct a + a{position:relative;padding-left:18px;}
+.quote__direct a + a::before{content:"·";position:absolute;left:3px;color:rgba(255,255,255,.45);}
 
 .formcard{background:var(--white);border-radius:var(--r-lg);padding:36px;}
 .formcard__title{font-size:26px;margin-bottom:22px;}
@@ -302,6 +304,7 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.02;letter-spac
 .field textarea{resize:vertical;min-height:118px;}
 .field .error{display:block;color:#C0392B;font-size:13px;margin-top:6px;}
 .field.is-invalid input,.field.is-invalid textarea{border-color:#C0392B;}
+.hp{position:absolute;left:-9999px;opacity:0;pointer-events:none;}
 .formcard__note{margin:14px 0 0;text-align:center;font-size:13px;color:var(--muted);}
 .formcard__ok{margin:12px 0 0;text-align:center;font-weight:600;color:#1E8449;}
 

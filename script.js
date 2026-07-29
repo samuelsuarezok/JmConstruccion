@@ -12,6 +12,7 @@
   'use strict';
 
   var WHATSAPP = '5493516671475'; // 54 + 9 + 351 + número
+  var ACCESS_KEY = 'a3c67e7c-218e-4e3a-963d-eaa57618f93f'; // Web3Forms: reenvía el formulario por e-mail
 
   /* ---------- 1. Menú móvil ---------- */
   var burger = document.getElementById('burger');
@@ -139,9 +140,30 @@
         'Teléfono: ' + form.elements.telefono.value.trim() + '\n' +
         'Consulta: ' + form.elements.mensaje.value.trim();
 
+      // 1) WhatsApp primero y de forma sincrónica: si se abriera después
+      //    del fetch, el navegador lo bloquearía por no venir directo del clic.
       window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(texto), '_blank', 'noopener');
 
+      // 2) Copia por e-mail, en segundo plano
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          access_key: ACCESS_KEY,
+          subject: 'Consulta desde la web — ' + form.elements.nombre.value.trim(),
+          from_name: 'Landing JM Construcción',
+          nombre: form.elements.nombre.value.trim(),
+          email: form.elements.email.value.trim(),
+          telefono: form.elements.telefono.value.trim(),
+          mensaje: form.elements.mensaje.value.trim(),
+          botcheck: form.elements.botcheck ? form.elements.botcheck.checked : false
+        })
+      }).catch(function () {
+        // Si falla el mail, la consulta igual llegó por WhatsApp
+      });
+
       if (okMsg) {
+        okMsg.textContent = 'Listo. Te abrimos WhatsApp y nos llega una copia por mail.';
         okMsg.hidden = false;
         setTimeout(function () { okMsg.hidden = true; }, 6000);
       }
